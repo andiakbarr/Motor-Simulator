@@ -10,6 +10,7 @@ the scripts that were actually used for the A1 to A4 bench tests (December 2026)
 - `scripts/axis_logger_hotkey.py`, `scripts/joystick_input.py`: A2 controls (steering, throttle, buttons).
 - `scripts/analyze_a1.py` to `analyze_a4.py`, `scripts/bench_common.py`: analysis of A1 to A4.
 - `scripts/run_selftest.py`: self-test, must end with `SELF-TEST PASSED`.
+- `scripts/A1/` to `scripts/A4/`: one README per bench test (which scripts, which commands). The scripts themselves stay in `scripts/` so imports, hashes and the shared output folder are unchanged.
 - `scripts/SHA256SUMS.txt`: SHA-256 of every script.
 - `docs/software_versions.md`: software versions and hashes.
 
