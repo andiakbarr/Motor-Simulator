@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Motor-Simulator: ETS2 motorcycle simulator marker script and bench-test scripts (A1-A4)"
+abstract: "Python scripts used to validate a motorcycle simulator built on Euro Truck Simulator 2 with LabStreamingLayer (LSL), fNIRS and EEG: telemetry and event-marker streaming, and the analysis scripts for the A1 to A4 bench tests (marker timing, controls, telemetry fidelity, system stability)."
+authors:
+  - family-names: "Akbar"
+    given-names: "Andi"
+    affiliation: "Universitas Brawijaya"
+repository-code: "https://github.com/andiakbarr/Motor-Simulator"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"
+keywords:
+  - motorcycle simulator
+  - Euro Truck Simulator 2
+  - LabStreamingLayer
+  - fNIRS
+  - EEG
+  - bench tests
